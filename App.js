@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { View, TouchableOpacity, Alert, StyleSheet, Text, Linking } from "react-native";
+import { View, TouchableOpacity, Alert, StyleSheet, Text, Linking, StatusBar } from "react-native";
 import * as Notifications from "expo-notifications";
 import * as Device from "expo-device";
 
@@ -8,7 +8,6 @@ Notifications.setNotificationHandler({
   handleNotification: async () => ({
     shouldShowAlert: true,
     shouldPlaySound: false,
-    shouldSetBadge: false,
   }),
 });
 
@@ -42,6 +41,7 @@ export default function App() {
 
   return (
     <View style={styles.container}>
+      <StatusBar style="light" backgroundColor="#000"/>
       <TouchableOpacity style={styles.btn} onPress={showDialog}>
         <Text style={styles.btnText}>Google</Text>
       </TouchableOpacity>
