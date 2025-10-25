@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Notifique",
+    "slug": "snack-3415c15c-eb01-4f40-9462-de1964859901",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/new-icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/new-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
